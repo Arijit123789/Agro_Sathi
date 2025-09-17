@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AgroSathi — Smart Farming</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path fill='%234ade80' d='M17,8C8,10,5.9,16.17,3.82,21.34L5.71,22l1.95-4.22c.79-1.71,2.03-3.14,3.61-4.22C14.89,12.05,17,10,17,8Z'/></svg>">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <div class="logo">AgroSathi</div>
+      <nav>
+        <a href="#home" id="nav_home">Home</a>
+        <a href="#about" id="nav_about">About</a>
+        <a href="#features" id="nav_features">Features</a>
+        <a href="#team" id="nav_team">Team</a>
+      </nav>
+      <div class="language-selector">
+          <select id="language-switcher">
+              <option value="en">English</option>
+              <option value="hi">हिन्दी</option>
+              <option value="bn">বাংলা</option>
+          </select>
+      </div>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1 class="hero-title" id="hero_title">Empowering Indian Farmers</h1>
+      <p class="hero-subtitle" id="hero_subtitle">Helping farmers make data-driven decisions with crop prediction, live market analysis, and plant disease detection.</p>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="about-content">
+      <h2 class="section-title" id="about_title">About AgroSathi</h2>
+      <p id="about_intro">AgroSathi is a one-stop platform aimed at revolutionizing Indian agriculture. Our mission is to increase productivity, reduce losses, and empower farmers economically by providing them with timely, personalized, and accurate support through technology.</p>
+      <h3 id="about_challenge_title">The Challenge Farmers Face</h3>
+      <p id="about_challenge_text">Today, farmers struggle to get the right information at the right time. Conventional advisory services have limited reach, and existing digital solutions are often hampered by language barriers and low technical literacy. This leads to uncertainty in crop selection, vulnerability to market fluctuations, and preventable losses from diseases.</p>
+      <h3 id="about_solution_title">Our Intelligent Solution</h3>
+      <p id="about_solution_text">AgroSathi bridges this gap with an AI-based decision support system. By integrating real-time soil data, weather forecasts, crop rotation history, and market price trends, our machine learning models suggest the most suitable crops while predicting yield and potential profit. Our simple, multilingual, and voice-supported mobile application makes this powerful technology accessible to every farmer.</p>
+    </div>
+  </section>
+
+  <section id="features">
+    <h2 class="section-title" id="features_title">Our Features</h2>
+    <div class="features-grid">
+      <div class="feature" onclick="window.location.href='crop_prediction.html'">
+        <div class="feature-icon"><i class="fas fa-seedling"></i></div>
+        <h3 id="feature1_title">Crop Prediction</h3>
+        <p id="feature1_desc">Get best crop suggestions using soil and weather data.</p>
+      </div>
+      <div class="feature" onclick="window.location.href='live_market.html'">
+        <div class="feature-icon"><i class="fas fa-chart-line"></i></div>
+        <h3 id="feature2_title">Live Market</h3>
+        <p id="feature2_desc">See mandi prices, market trends and best time to sell.</p>
+      </div>
+      <div class="feature" onclick="window.location.href='disease_detection.html'">
+        <div class="feature-icon"><i class="fas fa-microscope"></i></div>
+        <h3 id="feature3_title">Plant Disease</h3>
+        <p id="feature3_desc">Upload leaf image to detect diseases and get remedies.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="team">
+    <h2 class="section-title" id="team_title">Meet Our Team</h2>
+    <div class="team-grid">
+      <div class="member"><div class="member-inner"><div class="member-front"><img src="https://placehold.co/300x300/1c2b22/4ade80?text=Arif"/><h4>Arif Mondal</h4><p id="member1_role">Project Manager</p></div><div class="member-back"><h4 id="member1_name_back">Arif Mondal</h4><p id="member1_desc">Coordinates the entire project lifecycle ensuring deadlines and goals are met.</p><div class="socials"><a href="#"><i class="fab fa-linkedin"></i></a><a href="#"><i class="fas fa-envelope"></i></a></div></div></div></div>
+      <div class="member"><div class="member-inner"><div class="member-front"><img src="https://placehold.co/300x300/1c2b22/4ade80?text=Arijit"/><h4>Arijit Bhaya</h4><p id="member2_role">Frontend Developer</p></div><div class="member-back"><h4 id="member2_name_back">Arijit Bhaya</h4><p id="member2_desc">Expert in building immersive and responsive user interfaces with modern JS frameworks.</p><div class="socials"><a href="#"><i class="fab fa-linkedin"></i></a><a href="#"><i class="fab fa-github"></i></a></div></div></div></div>
+      <div class="member"><div class="member-inner"><div class="member-front"><img src="https://placehold.co/300x300/1c2b22/4ade80?text=Aniruddha"/><h4>Aniruddha Bhattacharya</h4><p id="member3_role">Backend Developer</p></div><div class="member-back"><h4 id="member3_name_back">Aniruddha Bhattacharya</h4><p id="member3_desc">Specializes in backend APIs, database design, and server-side optimization.</p><div class="socials"><a href="#"><i class="fab fa-linkedin"></i></a><a href="#"><i class="fab fa-github"></i></a></div></div></div></div>
+      <div class="member"><div class="member-inner"><div class="member-front"><img src="https://placehold.co/300x300/1c2b22/4ade80?text=Aditi"/><h4>Aditi</h4><p id="member4_role">ML Engineer</p></div><div class="member-back"><h4 id="member4_name_back">Aditi</h4><p id="member4_desc">Focuses on predictive models for crop yield and disease detection using AI.</p><div class="socials"><a href="#"><i class="fab fa-linkedin"></i></a><a href="#"><i class="fab fa-github"></i></a></div></div></div></div>
+      <div class="member"><div class="member-inner"><div class="member-front"><img src="https://placehold.co/300x300/1c2b22/4ade80?text=Seerin"/><h4>Seerin</h4><p id="member5_role">UI/UX Designer</p></div><div class="member-back"><h4 id="member5_name_back">Seerin</h4><p id="member5_desc">Designs clean, user-friendly interfaces tailored for multilingual farmers.</p><div class="socials"><a href="#"><i class="fab fa-linkedin"></i></a><a href="#"><i class="fab fa-dribbble"></i></a></div></div></div></div>
+      <div class="member"><div class="member-inner"><div class="member-front"><img src="https://placehold.co/300x300/1c2b22/4ade80?text=Srijita"/><h4>Srijita</h4><p id="member6_role">Data Analyst</p></div><div class="member-back"><h4 id="member6_name_back">Srijita</h4><p id="member6_desc">Expert in data visualization and extracting actionable insights from data.</p><div class="socials"><a href="#"><i class="fab fa-linkedin"></i></a><a href="#"><i class="fab fa-github"></i></a></div></div></div></div>
+    </div>
+  </section>
+
+  <footer id="footer_text">© AgroSathi — Smart multilingual UI</footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lenis/1.0.29/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.9.6/lottie.min.js"></script>
+
+  <script>
+    const translations = { en: { nav_home: "Home", nav_about: "About", nav_features: "Features", nav_team: "Team", hero_title: "Empowering Indian Farmers", hero_subtitle: "Helping farmers make data-driven decisions with crop prediction, live market analysis, and plant disease detection.", about_title: "About AgroSathi", about_intro: "AgroSathi is a one-stop platform aimed at revolutionizing Indian agriculture. Our mission is to increase productivity, reduce losses, and empower farmers economically by providing them with timely, personalized, and accurate support through technology.", about_challenge_title: "The Challenge Farmers Face", about_challenge_text: "Today, farmers struggle to get the right information at the right time. Conventional advisory services have limited reach, and existing digital solutions are often hampered by language barriers and low technical literacy. This leads to uncertainty in crop selection, vulnerability to market fluctuations, and preventable losses from diseases.", about_solution_title: "Our Intelligent Solution", about_solution_text: "AgroSathi bridges this gap with an AI-based decision support system. By integrating real-time soil data, weather forecasts, crop rotation history, and market price trends, our machine learning models suggest the most suitable crops while predicting yield and potential profit. Our simple, multilingual, and voice-supported mobile application makes this powerful technology accessible to every farmer.", features_title: "Our Features", feature1_title: "Crop Prediction", feature1_desc: "Get best crop suggestions using soil and weather data.", feature2_title: "Live Market", feature2_desc: "See mandi prices, market trends and best time to sell.", feature3_title: "Plant Disease", feature3_desc: "Upload leaf image to detect diseases and get remedies.", team_title: "Meet Our Team", member1_role: "Project Manager", member1_desc: "Coordinates the entire project lifecycle ensuring deadlines and goals are met.", member2_role: "Frontend Developer", member2_desc: "Expert in building immersive and responsive user interfaces with modern JS frameworks.", member3_role: "Backend Developer", member3_desc: "Specializes in backend APIs, database design, and server-side optimization.", member4_role: "ML Engineer", member4_desc: "Focuses on predictive models for crop yield and disease detection using AI.", member5_role: "UI/UX Designer", member5_desc: "Designs clean, user-friendly interfaces tailored for multilingual farmers.", member6_role: "Data Analyst", member6_desc: "Expert in data visualization and extracting actionable insights from data.", footer_text: "© AgroSathi — Smart multilingual UI", }, hi: { nav_home: "होम", nav_about: "हमारे बारे में", nav_features: "विशेषताएँ", nav_team: "हमारी टीम", hero_title: "भारतीय किसानों को सशक्त बनाना", hero_subtitle: "किसानों को फसल की भविष्यवाणी, लाइव बाजार विश्लेषण और पौधों की बीमारी का पता लगाने के साथ डेटा-संचालित निर्णय लेने में मदद करना।", about_title: "एग्रोसाथी के बारे में", about_intro: "एग्रोसाथी भारतीय कृषि में क्रांति लाने के उद्देश्य से एक वन-स्टॉप प्लेटफॉर्म है। हमारा मिशन प्रौद्योगिकी के माध्यम से किसानों को समय पर, व्यक्तिगत और सटीक सहायता प्रदान करके उत्पादकता बढ़ाना, घाटे को कम करना और उन्हें आर्थिक रूप से सशक्त बनाना है।", about_challenge_title: "किसानों के सामने चुनौती", about_challenge_text: "आज, किसानों को सही समय पर सही जानकारी प्राप्त करने के लिए संघर्ष करना पड़ता है। पारंपरिक सलाहकार सेवाओं की पहुंच सीमित है, और मौजूदा डिजिटल समाधान अक्सर भाषा बाधाओं और कम तकनीकी साक्षरता के कारण बाधित होते हैं। इससे फसल चयन में अनिश्चितता, बाजार के उतार-चढ़ाव के प्रति संवेदनशीलता और बीमारियों से रोके जा सकने वाले नुकसान होते हैं।", about_solution_title: "हमारा इंटेलिजेंट समाधान", about_solution_text: "एग्रोसाथी इस अंतर को एआई-आधारित निर्णय समर्थन प्रणाली से पाटता है। वास्तविक समय के मिट्टी के डेटा, मौसम के पूर्वानुमान, फसल रोटेशन इतिहास और बाजार मूल्य के रुझानों को एकीकृत करके, हमारे मशीन लर्निंग मॉडल उपज और संभावित लाभ की भविष्यवाणी करते हुए सबसे उपयुक्त फसलों का सुझाव देते हैं। हमारा सरल, बहुभाषी और आवाज-समर्थित मोबाइल एप्लिकेशन इस शक्तिशाली तकनीक को हर किसान के लिए सुलभ बनाता है।", features_title: "हमारी विशेषताएँ", feature1_title: "फसल भविष्यवाणी", feature1_desc: "मिट्टी और मौसम के आंकड़ों का उपयोग करके सर्वोत्तम फसल सुझाव प्राप्त करें।", feature2_title: "लाइव बाजार", feature2_desc: "मंडी की कीमतें, बाजार के रुझान और बेचने का सबसे अच्छा समय देखें।", feature3_title: "पादप रोग", feature3_desc: "बीमारियों का पता लगाने और उपचार पाने के लिए पत्ती की छवि अपलोड करें।", team_title: "हमारी टीम से मिलें", member1_role: "परियोजना प्रबंधक", member1_desc: "समय सीमा और लक्ष्यों को पूरा करना सुनिश्चित करने के लिए पूरे परियोजना जीवनचक्र का समन्वय करता है।", member2_role: "फ्रंटएंड डेवलपर", member2_desc: "आधुनिक जेएस फ्रेमवर्क के साथ इमर्सिव और उत्तरदायी यूजर इंटरफेस बनाने में विशेषज्ञ।", member3_role: "बैकएंड डेवलपर", member3_desc: "बैकएंड एपीआई, डेटाबेस डिजाइन और सर्वर-साइड ऑप्टिमाइज़ेशन में माहिर हैं।", member4_role: "एमएल इंजीनियर", member4_desc: "एआई का उपयोग करके फसल की उपज और रोग का पता लगाने के लिए भविष्य कहनेवाला मॉडल पर ध्यान केंद्रित करता है।", member5_role: "यूआई/यूएक्स डिजाइनर", member5_desc: "बहुभाषी किसानों के लिए तैयार किए गए स्वच्छ, उपयोगकर्ता-अनुकूल इंटरफेस डिजाइन करता है।", member6_role: "डेटा विश्लेषक", member6_desc: "डेटा विज़ुअलाइज़েশন और डेटा से कार्रवाई योग्य अंतर्दृष्टि निकालने में विशेषज्ञ।", footer_text: "© एग्रोसाथी - स्मार्ट बहुभाषी यूआई", }, bn: { nav_home: "হোম", nav_about: "আমাদের সম্পর্কে", nav_features: "বৈশিষ্ট্য", nav_team: "আমাদের দল", hero_title: "ভারতীয় কৃষকদের ক্ষমতায়ন", hero_subtitle: "ফসল পূর্বাভাস, লাইভ বাজার বিশ্লেষণ এবং উদ্ভিদ রোগ সনাক্তকরণের মাধ্যমে কৃষকদের ডেটা-চালিত সিদ্ধান্ত নিতে সহায়তা করা।", about_title: "এগ্রোসাথী সম্পর্কে", about_intro: "এগ্রোসাথী ভারতীয় কৃষিতে বিপ্লব ঘটানোর লক্ষ্যে একটি ওয়ান-স্টপ প্ল্যাটফর্ম। আমাদের লক্ষ্য হল প্রযুক্তির মাধ্যমে কৃষকদের সময়মত, ব্যক্তিগতকৃত এবং নির্ভুল সহায়তা প্রদান করে উৎপাদনশীলতা বৃদ্ধি করা, ক্ষতি হ্রাস করা এবং তাদের অর্থনৈতিকভাবে ক্ষমতায়ন করা।", about_challenge_title: "কৃষকদের চ্যালেঞ্জ", about_challenge_text: "আজ, কৃষকরা সঠিক সময়ে সঠিক তথ্য পেতে সংগ্রাম করে। প্রচলিত উপদেষ্টা পরিষেবাগুলির সীমিত নাগাল রয়েছে এবং বিদ্যমান ডিজিটাল সমাধানগুলি প্রায়শই ভাষার বাধা এবং কম প্রযুক্তিগত সাক্ষরতার কারণে বাধাগ্রস্ত হয়। এটি ফসল নির্বাচনে অনিশ্চয়তা, বাজারের ওঠানামার প্রতি দুর্বলতা এবং রোগ থেকে প্রতিরোধযোগ্য ক্ষতির দিকে পরিচালিত করে।", about_solution_title: "আমাদের বুদ্ধিমান সমাধান", about_solution_text: "এগ্রোসাথী একটি এআই-ভিত্তিক সিদ্ধান্ত সমর্থন সিস্টেমের মাধ্যমে এই ব্যবধান পূরণ করে। রিয়েল-টাইম মাটির ডেটা, আবহাওয়ার পূর্বাভাস, ফসল ঘূর্ণন ইতিহাস এবং বাজারের মূল্যের প্রবণতাগুলিকে একীভূত করে, আমাদের মেশিন লার্নিং মডেলগুলি ফলন এবং সম্ভাব্য লাভের পূর্বাভাস দেওয়ার সময় সবচেয়ে উপযুক্ত ফসলের পরামর্শ দেয়। আমাদের সহজ, বহুভাষিক এবং ভয়েস-সমর্থিত মোবাইল অ্যাপ্লিকেশন এই শক্তিশালী প্রযুক্তিকে প্রতিটি কৃষকের কাছে অ্যাক্সেসযোগ্য করে তোলে।", features_title: "আমাদের বৈশিষ্ট্য", feature1_title: "ফসল পূর্বাভাস", feature1_desc: "মাটি এবং আবহাওয়ার ডেটা ব্যবহার করে সেরা ফসলের পরামর্শ পান।", feature2_title: "লাইভ মার্কেট", feature2_desc: "মান্ডির দাম, বাজারের প্রবণতা এবং বিক্রি করার সেরা সময় দেখুন।", feature3_title: "উদ্ভিদ রোগ", feature3_desc: "রোগ সনাক্ত করতে এবং প্রতিকার পেতে পাতার ছবি আপলোড করুন।", team_title: "আমাদের দলের সাথে দেখা করুন", member1_role: "প্রকল্প ব্যবস্থাপক", member1_desc: "সময়সীমা এবং লক্ষ্য পূরণ নিশ্চিত করে পুরো প্রকল্প জীবনচক্র সমন্বয় করে।", member2_role: "ফ্রন্টএন্ড ডেভেলপার", member2_desc: "আধুনিক জেএস ফ্রেমওয়ার্কের সাথে ইমারসিভ এবং প্রতিক্রিয়াশীল ইউজার ইন্টারফেস তৈরিতে বিশেষজ্ঞ।", member3_role: "ব্যাকএন্ড ডেভেলপার", member3_desc: "ব্যাকএন্ড এপিআই, ডাটাবেস ডিজাইন এবং সার্ভার-সাইড অপ্টিমাইজেশানে বিশেষজ্ঞ।", member4_role: "এমএল ইঞ্জিনিয়ার", member4_desc: "এআই ব্যবহার করে ফসলের ফলন এবং রোগ সনাক্তকরণের জন্য ভবিষ্যদ্বাণীমূলক মডেলগুলিতে ফোকাস করে।", member5_role: "ইউআই/ইউএক্স ডিজাইনার", member5_desc: "বহুভাষী কৃষকদের জন্য তৈরি পরিষ্কার, ব্যবহারকারী-বান্ধব ইন্টারফেস ডিজাইন করে।", member6_role: "ডেটা বিশ্লেষক", member6_desc: "ডেটা ভিজ্যুয়ালাইজেশন এবং ডেটা থেকে কার্যকরী অন্তর্দৃষ্টি বের করতে বিশেষজ্ঞ।", footer_text: "© এগ্রোসাথী - স্মার্ট বহুভাষী ইউআই", } };
+    document.addEventListener("DOMContentLoaded", () => {
+      const languageSwitcher = document.getElementById("language-switcher");
+      const setLanguage = (language) => { const langData = translations[language]; for (const key in langData) { const element = document.getElementById(key); if (element) { element.innerHTML = langData[key]; } } localStorage.setItem('userLanguage', language); };
+      languageSwitcher.addEventListener("change", (event) => setLanguage(event.target.value));
+      const savedLanguage = localStorage.getItem('userLanguage') || 'en';
+      languageSwitcher.value = savedLanguage;
+      setLanguage(savedLanguage);
+      const lenis = new Lenis();
+      function raf(time) { lenis.raf(time); requestAnimationFrame(raf); }
+      requestAnimationFrame(raf);
+      gsap.registerPlugin(ScrollTrigger);
+      gsap.from("header", { y: -100, duration: 1, ease: "power3.out" });
+      gsap.from(".hero-title", { opacity: 0, y: 30, duration: 1, delay: 0.5 });
+      gsap.from(".hero-subtitle", { opacity: 0, y: 30, duration: 1, delay: 0.8 });
+      const sections = document.querySelectorAll("section:not(.hero)");
+      sections.forEach(section => {
+        gsap.from(section.querySelectorAll(".section-title, .about-content > *, .features-grid, .team-grid"), {
+          scrollTrigger: { trigger: section, start: "top 80%", toggleActions: "play none none none" },
+          opacity: 0, y: 50, duration: 1, stagger: 0.2, ease: "power3.out"
+        });
+      });
+    });
+  </script>
+</body>
+</html>
